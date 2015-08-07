@@ -1,0 +1,3 @@
+Welcome to the samp-missions wiki!
+
+More details coming soon...
