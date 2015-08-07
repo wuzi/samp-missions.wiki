@@ -4,16 +4,30 @@ util.inc is an include where the contributors can add macros and functions to fa
 
 Current functions & macros:
 -----------------
-`PlaySelectSound(playerid)` - Sound used when the player selects something or enter a checkpoint.
+`PlaySelectSound(playerid)`
 
-`PlayConfirmSound(playerid)` - Sound used when the player confirms something.
+Sound used when the player selects something or enter a checkpoint.
 
-`PlayErrorSound(playerid)` - Sound used when the player is not permitted to do something.
+`PlayConfirmSound(playerid)`
 
-`PlayCancelSound(playerid)` - Sound used when the player cancel some action.
+Sound used when the player confirms something.
 
-`ClearPlayerScreen(playerid)` - Clears the player's chat.
+`PlayErrorSound(playerid)`
 
-`IsPlayerInArea(playerid, Float:minx, Float:miny, Float:maxx, Float:maxy)` - Checks if a player is in an area.
+Sound used when the player is not permitted to do something.
 
-`PlayMissionPassedSound(playerid)` - Plays the GTA:SA passed mission sound.
+`PlayCancelSound(playerid)`
+
+Sound used when the player cancel some action.
+
+`ClearPlayerScreen(playerid)`
+
+Clears the player's chat.
+
+`IsPlayerInArea(playerid, Float:minx, Float:miny, Float:maxx, Float:maxy)`
+
+Checks if a player is in an area.
+
+`PlayMissionPassedSound(playerid)`
+
+Plays the GTA:SA passed mission sound.
